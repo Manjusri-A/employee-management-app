@@ -1,0 +1,21 @@
+body{
+    font-family: Arial;
+    margin:40px;
+}
+
+h1{
+    color:#0078D4;
+}
+
+input{
+    padding:10px;
+}
+
+button{
+    padding:10px;
+    margin-left:10px;
+}
+
+li{
+    margin-top:10px;
+}
