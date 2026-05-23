@@ -1,0 +1,16 @@
+trigger:
+- main
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+- script: |
+    echo "Starting Employee Management App Build"
+    echo "Checking project files..."
+    ls -la
+  displayName: 'Validate Files'
+
+- script: |
+    echo "Build completed successfully"
+  displayName: 'Build Validation'
